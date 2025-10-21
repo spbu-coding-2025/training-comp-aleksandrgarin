@@ -1,8 +1,2 @@
-#!/bin/sh -e
-
-ROOTDIR=$(realpath "$(dirname "$0")/..")
-SRCDIR="$ROOTDIR/src"
-BUILDDIR="$ROOTDIR/build"
-
-# Ğ Ğ°ÑĞ¿Ğ¾Ğ»Ğ¾Ğ¶Ğ¸Ñ‚Ğµ ÑĞ²Ğ¾Ñ ĞºĞ¾Ğ¼Ğ°Ğ½Ğ´Ñƒ Ğ½Ğ° ÑĞ»ĞµĞ´ÑƒÑÑ‰ĞµĞ¹ ÑÑ‚Ñ€Ğ¾ĞºĞµ
-gcc /home/alex/training-comp-aleksandrgarin/build main.o -o /home/alex/training-comp-aleksandrgarin/build main
+VimCrypt~03!Ä’c·Îö‘Ö&Ÿr—Bè½jğãŞ±óùïhF©ÊùÄ«7µ,l*W®™(4OáåÆÚ~]•Ø!ŸÜ½¨ÓìbÊøA'šˆš÷Xg¾±ôdúü‡é7#Í’sJX°óÑï¦ÑÖ…ïŠô½¶Ç†¥Z‚¬‡Ï[®ŠÌ7l6t`R3´
+”3QâT°Œº¾I|ı1^÷æÇ®Õ gáåP0‰r&ô~­RÅBcFê¢u²-mÂb+J¦ñ!_Vç§ËAËØáŒ¸íÑq’™ğü%6meÙl÷ŞUXgì¾q’X(äËÓK×á›wå
